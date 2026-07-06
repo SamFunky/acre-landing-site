@@ -1,0 +1,12 @@
+{
+  "projects": {
+    "default": "sam-funk-portfolio"
+  },
+  "targets": {
+    "sam-funk-portfolio": {
+      "hosting": {
+        "acre": ["acre-landing-site"]
+      }
+    }
+  }
+}
